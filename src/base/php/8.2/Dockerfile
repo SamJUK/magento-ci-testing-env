@@ -1,1 +1,1 @@
-FROM php:8.2.35-fpm-alpine
+FROM php:8.2.37-fpm-alpine
